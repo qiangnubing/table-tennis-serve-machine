@@ -1,26 +1,18 @@
 # 乒乓球发球机
+观看该项目可点击视频：https://www.bilibili.com/video/BV1b54y187s4/
 
-#### 介绍
+#### 项目介绍
 简易乒乓球发球机，通过简单的电机和驱动板组合，配合3D打印零件即可制作。
 
+#### 硬件架构
+XXXXXXXX
+
+
 #### 软件架构
-软件架构说明
-
-
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
+XXXXXXXX
 
 #### 使用说明
-
-1.  xxxx
-2.  xxxx
+XXXXXXXX
 
 #### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
+1.吕桐
