@@ -28,7 +28,7 @@
 
 电压5V-6V，电流2A即可。
 
- **零件安装方式：** 
+ **安装流程：** 
 
 ![输入图片说明](https://gitee.com/lv_tong/table-tennis-serve-machine/raw/master/%E8%AF%B4%E6%98%8E/%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.gif "在这里输入图片标题")
 
