@@ -24,7 +24,7 @@
 ![输入图片说明](https://gitee.com/lv_tong/table-tennis-serve-machine/raw/master/%E8%AF%B4%E6%98%8E/%E7%94%B5%E8%B7%AF%E8%BF%9E%E6%8E%A5%E5%9B%BE.png "在这里输入图片标题")
 
  **电源规格：** 
-
+电源电压5V-6V，电源电流1A-2A即可。
 
 ### 软件架构
 硬件列表
