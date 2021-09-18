@@ -1,5 +1,5 @@
 # 乒乓球发球机
-观看该项目可点击视频：[https://www.bilibili.com/video/BV15Q4y1k72x?share_source=copy_web](http://https://www.bilibili.com/video/BV15Q4y1k72x?share_source=copy_web)
+观看该项目可点击视频：https://www.bilibili.com/video/BV15Q4y1k72x?share_source=copy_web
 
 ### 项目介绍
 
