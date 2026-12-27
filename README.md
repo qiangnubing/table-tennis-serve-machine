@@ -1,3 +1,5 @@
+[English](README_EN.md) | **简体中文**
+
 # 乒乓球发球机
 观看该项目可点击视频：https://www.bilibili.com/video/BV15Q4y1k72x?share_source=copy_web
 
@@ -22,7 +24,7 @@
 
  **电路连接方式：** 
 
-![输入图片说明](https://gitee.com/lv_tong/table-tennis-serve-machine/raw/master/%E8%AF%B4%E6%98%8E/%E7%94%B5%E8%B7%AF%E8%BF%9E%E6%8E%A5%E5%9B%BE.png "在这里输入图片标题")
+![电路连接图](%E8%AF%B4%E6%98%8E/%E7%94%B5%E8%B7%AF%E8%BF%9E%E6%8E%A5%E5%9B%BE.png)
 
  **电源规格：** 
 
@@ -30,7 +32,7 @@
 
  **安装流程：** 
 
-![输入图片说明](https://gitee.com/lv_tong/table-tennis-serve-machine/raw/master/%E8%AF%B4%E6%98%8E/%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.gif "在这里输入图片标题")
+![安装流程](%E8%AF%B4%E6%98%8E/%E5%AE%89%E8%A3%85%E6%B5%81%E7%A8%8B.gif)
 
 ### 软件架构
 
